@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+# weights, references and generated images never go into git
+adapters/
+third_party_adapters/
+refs/
+out/
+*.safetensors
+*.png
+*.jpg
+*.gif
+!assets/*.png
+!assets/*.jpg
+!assets/*.gif
+*.log
+eval_*.json

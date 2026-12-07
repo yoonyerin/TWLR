@@ -1,0 +1,17 @@
+# Exact versions the released results were produced and re-verified with
+# (Python 3.12, CUDA 12.1, NVIDIA RTX A6000). Looser ranges are in pyproject.toml.
+torch==2.5.1
+diffusers==0.37.1
+transformers==5.4.0
+peft==0.19.1
+accelerate>=1.0
+huggingface_hub>=0.30
+safetensors>=0.4
+sentencepiece
+protobuf
+numpy
+pillow
+scipy          # paired statistics in docs/REPRODUCE.md
+pytest         # tests/
+# scripts/add_imagereward.py needs `image-reward`, which pins an older
+# transformers; install it in a separate environment.

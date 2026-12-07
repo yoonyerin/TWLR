@@ -1,0 +1,2878 @@
+{
+ "tokenizer": "black-forest-labs/FLUX.1-dev:tokenizer_2",
+ "max_len": 512,
+ "cases": [
+  {
+   "prompt_file": "prompts_main.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_disjoint",
+   "index": 0,
+   "prompt": "A photo of car_A car on the left and car_B car on the right.",
+   "rewritten": "A photo of sks04 car on the left and sks05 car on the right.",
+   "concepts": [
+    "car_A",
+    "car_B"
+   ],
+   "spans": {
+    "car_A": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "car_B": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_main.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_disjoint",
+   "index": 1,
+   "prompt": "A photo of car_C car on the left and car_D car on the right.",
+   "rewritten": "A photo of sks06 car on the left and sks07 car on the right.",
+   "concepts": [
+    "car_C",
+    "car_D"
+   ],
+   "spans": {
+    "car_C": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "car_D": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_main.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_disjoint",
+   "index": 2,
+   "prompt": "A photo of car_G car above and car_K car below.",
+   "rewritten": "A photo of sks10 car above and sks14 car below.",
+   "concepts": [
+    "car_G",
+    "car_K"
+   ],
+   "spans": {
+    "car_G": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "car_K": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_main.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_disjoint",
+   "index": 3,
+   "prompt": "A photo of backpack on the left and purse_B purse on the right.",
+   "rewritten": "A photo of sks01 backpack on the left and sks25 purse on the right.",
+   "concepts": [
+    "backpack",
+    "purse_B"
+   ],
+   "spans": {
+    "backpack": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "purse_B": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_main.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_disjoint",
+   "index": 4,
+   "prompt": "A photo of purse_C purse on the left and purse_D purse on the right.",
+   "rewritten": "A photo of sks26 purse on the left and sks27 purse on the right.",
+   "concepts": [
+    "purse_C",
+    "purse_D"
+   ],
+   "spans": {
+    "purse_C": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "purse_D": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_main.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_disjoint",
+   "index": 5,
+   "prompt": "A photo of backpack above and purse_C purse below.",
+   "rewritten": "A photo of sks01 backpack above and sks26 purse below.",
+   "concepts": [
+    "backpack",
+    "purse_C"
+   ],
+   "spans": {
+    "backpack": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "purse_C": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_main.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_disjoint",
+   "index": 6,
+   "prompt": "A photo of cup_A cup on the left and teapot on the right.",
+   "rewritten": "A photo of sks18 cup on the left and sks29 teapot on the right.",
+   "concepts": [
+    "teapot",
+    "cup_A"
+   ],
+   "spans": {
+    "teapot": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "cup_A": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_main.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_disjoint",
+   "index": 7,
+   "prompt": "A photo of cup_C cup above and can below.",
+   "rewritten": "A photo of sks20 cup above and sks02 can below.",
+   "concepts": [
+    "cup_C",
+    "can"
+   ],
+   "spans": {
+    "cup_C": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "can": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_main.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_disjoint",
+   "index": 8,
+   "prompt": "A photo of clock above and candle below.",
+   "rewritten": "A photo of sks17 clock above and sks03 candle below.",
+   "concepts": [
+    "candle",
+    "clock"
+   ],
+   "spans": {
+    "candle": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "clock": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_main.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_disjoint",
+   "index": 9,
+   "prompt": "A photo of vase on the left and clock on the right.",
+   "rewritten": "A photo of sks30 vase on the left and sks17 clock on the right.",
+   "concepts": [
+    "clock",
+    "vase"
+   ],
+   "spans": {
+    "clock": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "vase": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_main.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_disjoint",
+   "index": 10,
+   "prompt": "A photo of pink sunglasses above and duck toy below.",
+   "rewritten": "A photo of sks23 sunglasses above and sks22 duck_toy below.",
+   "concepts": [
+    "pink_sunglasses",
+    "duck_toy"
+   ],
+   "spans": {
+    "pink_sunglasses": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "duck_toy": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_main.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_overlapping",
+   "index": 0,
+   "prompt": "A photo of dog wearing pink sunglasses.",
+   "rewritten": "A photo of sks21 dog wearing sks23 sunglasses.",
+   "concepts": [
+    "pink_sunglasses",
+    "dog"
+   ],
+   "spans": {
+    "pink_sunglasses": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "dog": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_main.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_overlapping",
+   "index": 1,
+   "prompt": "A photo of dog holding duck toy.",
+   "rewritten": "A photo of sks21 dog holding sks22 duck_toy.",
+   "concepts": [
+    "duck_toy",
+    "dog"
+   ],
+   "spans": {
+    "duck_toy": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "dog": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_main.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_overlapping",
+   "index": 2,
+   "prompt": "A photo of dog holding cup_B cup.",
+   "rewritten": "A photo of sks21 dog holding sks19 cup.",
+   "concepts": [
+    "cup_B",
+    "dog"
+   ],
+   "spans": {
+    "cup_B": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "dog": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_main.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_overlapping",
+   "index": 3,
+   "prompt": "A photo of cat sitting on table_A table.",
+   "rewritten": "A photo of sks15 cat sitting on sks28 table.",
+   "concepts": [
+    "table_A",
+    "cat"
+   ],
+   "spans": {
+    "table_A": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "cat": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_main.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_overlapping",
+   "index": 4,
+   "prompt": "A photo of candle on table_A table.",
+   "rewritten": "A photo of sks03 candle on sks28 table.",
+   "concepts": [
+    "table_A",
+    "candle"
+   ],
+   "spans": {
+    "table_A": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "candle": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_main.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_overlapping",
+   "index": 5,
+   "prompt": "A photo of teapot on table_A table.",
+   "rewritten": "A photo of sks29 teapot on sks28 table.",
+   "concepts": [
+    "table_A",
+    "teapot"
+   ],
+   "spans": {
+    "table_A": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "teapot": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_main.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_overlapping",
+   "index": 6,
+   "prompt": "A photo of backpack next to purse_B purse on table_A table.",
+   "rewritten": "A photo of sks01 backpack next to sks25 purse on sks28 table.",
+   "concepts": [
+    "backpack",
+    "purse_B",
+    "table_A"
+   ],
+   "spans": {
+    "backpack": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "purse_B": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "table_A": [
+     18,
+     19,
+     20,
+     21,
+     22,
+     23
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_main.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_overlapping",
+   "index": 7,
+   "prompt": "A photo of purse_C purse next to can on table_A table.",
+   "rewritten": "A photo of sks26 purse next to sks02 can on sks28 table.",
+   "concepts": [
+    "purse_C",
+    "table_A",
+    "can"
+   ],
+   "spans": {
+    "purse_C": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "table_A": [
+     18,
+     19,
+     20,
+     21,
+     22,
+     23
+    ],
+    "can": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_main.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_overlapping",
+   "index": 8,
+   "prompt": "A photo of vase next to clock on table_A table.",
+   "rewritten": "A photo of sks30 vase next to sks17 clock on sks28 table.",
+   "concepts": [
+    "table_A",
+    "clock",
+    "vase"
+   ],
+   "spans": {
+    "table_A": [
+     18,
+     19,
+     20,
+     21,
+     22,
+     23
+    ],
+    "clock": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "vase": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_main.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_overlapping",
+   "index": 9,
+   "prompt": "A photo of dog wearing pink sunglasses, with cat sitting on the right side of the image.",
+   "rewritten": "A photo of sks21 dog wearing sks23 sunglasses, with sks15 cat sitting on the right side of the image.",
+   "concepts": [
+    "pink_sunglasses",
+    "cat",
+    "dog"
+   ],
+   "spans": {
+    "pink_sunglasses": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "cat": [
+     18,
+     19,
+     20,
+     21,
+     22,
+     23
+    ],
+    "dog": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_main.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "attribute_level_mixing",
+   "index": 0,
+   "prompt": "A photo of a vehicle with the texture of car_A car and the color of car_B car.",
+   "rewritten": "A photo of a vehicle with the texture of sks04 car and the color of sks05 car.",
+   "concepts": [
+    "car_A",
+    "car_B"
+   ],
+   "spans": {
+    "car_A": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "car_B": [
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_main.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "attribute_level_mixing",
+   "index": 1,
+   "prompt": "A photo of a vehicle with the color of car_C car and the shape of car_B car.",
+   "rewritten": "A photo of a vehicle with the color of sks06 car and the shape of sks05 car.",
+   "concepts": [
+    "car_B",
+    "car_C"
+   ],
+   "spans": {
+    "car_B": [
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "car_C": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_main.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "attribute_level_mixing",
+   "index": 2,
+   "prompt": "A photo of a vehicle with the color of car_D car and the shape of car_C car.",
+   "rewritten": "A photo of a vehicle with the color of sks07 car and the shape of sks06 car.",
+   "concepts": [
+    "car_C",
+    "car_D"
+   ],
+   "spans": {
+    "car_C": [
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "car_D": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_main.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "attribute_level_mixing",
+   "index": 3,
+   "prompt": "A photo of a vehicle with the color of car_B car and the shape of car_C car.",
+   "rewritten": "A photo of a vehicle with the color of sks05 car and the shape of sks06 car.",
+   "concepts": [
+    "car_B",
+    "car_C"
+   ],
+   "spans": {
+    "car_B": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "car_C": [
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_main.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "attribute_level_mixing",
+   "index": 4,
+   "prompt": "A photo of a vehicle with the color of car_G car and the shape of car_K car.",
+   "rewritten": "A photo of a vehicle with the color of sks10 car and the shape of sks14 car.",
+   "concepts": [
+    "car_G",
+    "car_K"
+   ],
+   "spans": {
+    "car_G": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "car_K": [
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_main.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "attribute_level_mixing",
+   "index": 5,
+   "prompt": "A photo of a bag with the color of backpack and the texture of purse_B purse.",
+   "rewritten": "A photo of a bag with the color of sks01 backpack and the texture of sks25 purse.",
+   "concepts": [
+    "backpack",
+    "purse_B"
+   ],
+   "spans": {
+    "backpack": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "purse_B": [
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_main.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "attribute_level_mixing",
+   "index": 6,
+   "prompt": "A photo of with a shape of cup_A cup and the color of teapot.",
+   "rewritten": "A photo of with a shape of sks18 cup and the color of sks29 teapot.",
+   "concepts": [
+    "teapot",
+    "cup_A"
+   ],
+   "spans": {
+    "teapot": [
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "cup_A": [
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_confirmation.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_disjoint",
+   "index": 0,
+   "prompt": "A photo of car_A car on the left and car_B car on the right.",
+   "rewritten": "A photo of sks04 car on the left and sks05 car on the right.",
+   "concepts": [
+    "car_A",
+    "car_B"
+   ],
+   "spans": {
+    "car_A": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "car_B": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_confirmation.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_disjoint",
+   "index": 1,
+   "prompt": "A photo of car_B car on the left and car_C car on the right.",
+   "rewritten": "A photo of sks05 car on the left and sks06 car on the right.",
+   "concepts": [
+    "car_B",
+    "car_C"
+   ],
+   "spans": {
+    "car_B": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "car_C": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_confirmation.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_disjoint",
+   "index": 2,
+   "prompt": "A photo of car_A car on the left and car_C car on the right.",
+   "rewritten": "A photo of sks04 car on the left and sks06 car on the right.",
+   "concepts": [
+    "car_A",
+    "car_C"
+   ],
+   "spans": {
+    "car_A": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "car_C": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_confirmation.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_disjoint",
+   "index": 3,
+   "prompt": "A photo of cat on the left and dog on the right.",
+   "rewritten": "A photo of sks15 cat on the left and sks21 dog on the right.",
+   "concepts": [
+    "cat",
+    "dog"
+   ],
+   "spans": {
+    "cat": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "dog": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_confirmation.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_disjoint",
+   "index": 4,
+   "prompt": "A photo of teapot on the left and clock on the right.",
+   "rewritten": "A photo of sks29 teapot on the left and sks17 clock on the right.",
+   "concepts": [
+    "teapot",
+    "clock"
+   ],
+   "spans": {
+    "teapot": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "clock": [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_confirmation.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_disjoint",
+   "index": 5,
+   "prompt": "A photo of cup_A cup on the left and teapot on the right.",
+   "rewritten": "A photo of sks18 cup on the left and sks29 teapot on the right.",
+   "concepts": [
+    "teapot",
+    "cup_A"
+   ],
+   "spans": {
+    "teapot": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "cup_A": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_confirmation.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_disjoint",
+   "index": 6,
+   "prompt": "A photo of cup_A cup on the left and cup_B cup on the right.",
+   "rewritten": "A photo of sks18 cup on the left and sks19 cup on the right.",
+   "concepts": [
+    "cup_A",
+    "cup_B"
+   ],
+   "spans": {
+    "cup_A": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "cup_B": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_confirmation.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_disjoint",
+   "index": 7,
+   "prompt": "A photo of dog on the left and car_A car on the right.",
+   "rewritten": "A photo of sks21 dog on the left and sks04 car on the right.",
+   "concepts": [
+    "car_A",
+    "dog"
+   ],
+   "spans": {
+    "car_A": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "dog": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_confirmation.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_disjoint",
+   "index": 8,
+   "prompt": "A photo of cat on the left and clock on the right.",
+   "rewritten": "A photo of sks15 cat on the left and sks17 clock on the right.",
+   "concepts": [
+    "clock",
+    "cat"
+   ],
+   "spans": {
+    "clock": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "cat": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_confirmation.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_disjoint",
+   "index": 9,
+   "prompt": "A photo of cup_B cup on the left and clock on the right.",
+   "rewritten": "A photo of sks19 cup on the left and sks17 clock on the right.",
+   "concepts": [
+    "clock",
+    "cup_B"
+   ],
+   "spans": {
+    "clock": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "cup_B": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_confirmation.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_overlapping",
+   "index": 0,
+   "prompt": "A photo of dog sitting next to cat.",
+   "rewritten": "A photo of sks21 dog sitting next to sks15 cat.",
+   "concepts": [
+    "cat",
+    "dog"
+   ],
+   "spans": {
+    "cat": [
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "dog": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_confirmation.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_overlapping",
+   "index": 1,
+   "prompt": "A photo of cat next to teapot.",
+   "rewritten": "A photo of sks15 cat next to sks29 teapot.",
+   "concepts": [
+    "teapot",
+    "cat"
+   ],
+   "spans": {
+    "teapot": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "cat": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_confirmation.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_overlapping",
+   "index": 2,
+   "prompt": "A photo of dog next to clock.",
+   "rewritten": "A photo of sks21 dog next to sks17 clock.",
+   "concepts": [
+    "clock",
+    "dog"
+   ],
+   "spans": {
+    "clock": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "dog": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_confirmation.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_overlapping",
+   "index": 3,
+   "prompt": "A photo of cat sitting on car_A car.",
+   "rewritten": "A photo of sks15 cat sitting on sks04 car.",
+   "concepts": [
+    "car_A",
+    "cat"
+   ],
+   "spans": {
+    "car_A": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "cat": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_confirmation.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_overlapping",
+   "index": 4,
+   "prompt": "A photo of dog beside cup_A cup.",
+   "rewritten": "A photo of sks21 dog beside sks18 cup.",
+   "concepts": [
+    "cup_A",
+    "dog"
+   ],
+   "spans": {
+    "cup_A": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "dog": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_confirmation.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "attribute_level_mixing",
+   "index": 0,
+   "prompt": "A photo of a vehicle with the texture of car_A car and the color of car_C car.",
+   "rewritten": "A photo of a vehicle with the texture of sks04 car and the color of sks06 car.",
+   "concepts": [
+    "car_A",
+    "car_C"
+   ],
+   "spans": {
+    "car_A": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "car_C": [
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_confirmation.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "attribute_level_mixing",
+   "index": 1,
+   "prompt": "A photo of a vehicle with the color of car_B car and the shape of car_C car.",
+   "rewritten": "A photo of a vehicle with the color of sks05 car and the shape of sks06 car.",
+   "concepts": [
+    "car_B",
+    "car_C"
+   ],
+   "spans": {
+    "car_B": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "car_C": [
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_confirmation.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "attribute_level_mixing",
+   "index": 2,
+   "prompt": "A photo of a cup with the shape of cup_A cup and the pattern of cup_B cup.",
+   "rewritten": "A photo of a cup with the shape of sks18 cup and the pattern of sks19 cup.",
+   "concepts": [
+    "cup_A",
+    "cup_B"
+   ],
+   "spans": {
+    "cup_A": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "cup_B": [
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_confirmation.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "attribute_level_mixing",
+   "index": 3,
+   "prompt": "A photo of a teapot with the color of teapot and the pattern of cup_A cup.",
+   "rewritten": "A photo of a sks29 teapot with the color of sks29 teapot and the pattern of sks18 cup.",
+   "concepts": [
+    "teapot",
+    "cup_A"
+   ],
+   "spans": {
+    "teapot": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "cup_A": [
+     27,
+     28,
+     29,
+     30,
+     31,
+     32
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_confirmation.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "attribute_level_mixing",
+   "index": 4,
+   "prompt": "A photo of an animal with the fur of dog and the pose of cat.",
+   "rewritten": "A photo of an animal with the fur of sks21 dog and the pose of sks15 cat.",
+   "concepts": [
+    "cat",
+    "dog"
+   ],
+   "spans": {
+    "cat": [
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "dog": [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_broad30.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_disjoint",
+   "index": 0,
+   "prompt": "A photo of car_D car on the left and car_E car on the right.",
+   "rewritten": "A photo of sks07 car on the left and sks08 car on the right.",
+   "concepts": [
+    "car_D",
+    "car_E"
+   ],
+   "spans": {
+    "car_D": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "car_E": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_broad30.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_disjoint",
+   "index": 1,
+   "prompt": "A photo of car_F car on the left and car_G car on the right.",
+   "rewritten": "A photo of sks09 car on the left and sks10 car on the right.",
+   "concepts": [
+    "car_F",
+    "car_G"
+   ],
+   "spans": {
+    "car_F": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "car_G": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_broad30.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_disjoint",
+   "index": 2,
+   "prompt": "A photo of car_H car on the left and car_I car on the right.",
+   "rewritten": "A photo of sks11 car on the left and sks12 car on the right.",
+   "concepts": [
+    "car_H",
+    "car_I"
+   ],
+   "spans": {
+    "car_H": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "car_I": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_broad30.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_disjoint",
+   "index": 3,
+   "prompt": "A photo of car_J car on the left and car_K car on the right.",
+   "rewritten": "A photo of sks13 car on the left and sks14 car on the right.",
+   "concepts": [
+    "car_J",
+    "car_K"
+   ],
+   "spans": {
+    "car_J": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "car_K": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_broad30.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_disjoint",
+   "index": 4,
+   "prompt": "A photo of purse_A purse on the left and purse_B purse on the right.",
+   "rewritten": "A photo of sks24 purse on the left and sks25 purse on the right.",
+   "concepts": [
+    "purse_A",
+    "purse_B"
+   ],
+   "spans": {
+    "purse_A": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "purse_B": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_broad30.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_disjoint",
+   "index": 5,
+   "prompt": "A photo of purse_C purse on the left and purse_D purse on the right.",
+   "rewritten": "A photo of sks26 purse on the left and sks27 purse on the right.",
+   "concepts": [
+    "purse_C",
+    "purse_D"
+   ],
+   "spans": {
+    "purse_C": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "purse_D": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_broad30.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_disjoint",
+   "index": 6,
+   "prompt": "A photo of backpack on the left and vase on the right.",
+   "rewritten": "A photo of sks01 backpack on the left and sks30 vase on the right.",
+   "concepts": [
+    "backpack",
+    "vase"
+   ],
+   "spans": {
+    "backpack": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "vase": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_broad30.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_disjoint",
+   "index": 7,
+   "prompt": "A photo of can on the left and candle on the right.",
+   "rewritten": "A photo of sks02 can on the left and sks03 candle on the right.",
+   "concepts": [
+    "candle",
+    "can"
+   ],
+   "spans": {
+    "candle": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "can": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_broad30.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_disjoint",
+   "index": 8,
+   "prompt": "A photo of duck_toy on the left and chair_A chair on the right.",
+   "rewritten": "A photo of sks22 duck_toy on the left and sks16 chair on the right.",
+   "concepts": [
+    "duck_toy",
+    "chair_A"
+   ],
+   "spans": {
+    "duck_toy": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "chair_A": [
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_broad30.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_disjoint",
+   "index": 9,
+   "prompt": "A photo of pink_sunglasses on the left and table_A table on the right.",
+   "rewritten": "A photo of sks23 sunglasses on the left and sks28 table on the right.",
+   "concepts": [
+    "pink_sunglasses",
+    "table_A"
+   ],
+   "spans": {
+    "pink_sunglasses": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "table_A": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_broad30.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_disjoint",
+   "index": 10,
+   "prompt": "A photo of cup_C cup on the left and backpack on the right.",
+   "rewritten": "A photo of sks20 cup on the left and sks01 backpack on the right.",
+   "concepts": [
+    "backpack",
+    "cup_C"
+   ],
+   "spans": {
+    "backpack": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "cup_C": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_broad30.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_disjoint",
+   "index": 11,
+   "prompt": "A photo of vase on the left and car_D car on the right.",
+   "rewritten": "A photo of sks30 vase on the left and sks07 car on the right.",
+   "concepts": [
+    "car_D",
+    "vase"
+   ],
+   "spans": {
+    "car_D": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "vase": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_broad30.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_disjoint",
+   "index": 12,
+   "prompt": "A photo of candle on the left and purse_A purse on the right.",
+   "rewritten": "A photo of sks03 candle on the left and sks24 purse on the right.",
+   "concepts": [
+    "purse_A",
+    "candle"
+   ],
+   "spans": {
+    "purse_A": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "candle": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_broad30.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_disjoint",
+   "index": 13,
+   "prompt": "A photo of duck_toy on the left and can on the right.",
+   "rewritten": "A photo of sks22 duck_toy on the left and sks02 can on the right.",
+   "concepts": [
+    "duck_toy",
+    "can"
+   ],
+   "spans": {
+    "duck_toy": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "can": [
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_broad30.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_disjoint",
+   "index": 14,
+   "prompt": "A photo of table_A table on the left and chair_A chair on the right.",
+   "rewritten": "A photo of sks28 table on the left and sks16 chair on the right.",
+   "concepts": [
+    "chair_A",
+    "table_A"
+   ],
+   "spans": {
+    "chair_A": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "table_A": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_broad30.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_overlapping",
+   "index": 0,
+   "prompt": "A photo of duck_toy sitting next to vase.",
+   "rewritten": "A photo of sks22 duck_toy sitting next to sks30 vase.",
+   "concepts": [
+    "duck_toy",
+    "vase"
+   ],
+   "spans": {
+    "duck_toy": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "vase": [
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_broad30.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_overlapping",
+   "index": 1,
+   "prompt": "A photo of backpack next to chair_A chair.",
+   "rewritten": "A photo of sks01 backpack next to sks16 chair.",
+   "concepts": [
+    "backpack",
+    "chair_A"
+   ],
+   "spans": {
+    "backpack": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "chair_A": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_broad30.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_overlapping",
+   "index": 2,
+   "prompt": "A photo of candle next to purse_A purse.",
+   "rewritten": "A photo of sks03 candle next to sks24 purse.",
+   "concepts": [
+    "purse_A",
+    "candle"
+   ],
+   "spans": {
+    "purse_A": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "candle": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_broad30.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_overlapping",
+   "index": 3,
+   "prompt": "A photo of can beside cup_C cup.",
+   "rewritten": "A photo of sks02 can beside sks20 cup.",
+   "concepts": [
+    "cup_C",
+    "can"
+   ],
+   "spans": {
+    "cup_C": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "can": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_broad30.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_overlapping",
+   "index": 4,
+   "prompt": "A photo of pink_sunglasses on table_A table.",
+   "rewritten": "A photo of sks23 sunglasses on sks28 table.",
+   "concepts": [
+    "pink_sunglasses",
+    "table_A"
+   ],
+   "spans": {
+    "pink_sunglasses": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "table_A": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_broad30.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_overlapping",
+   "index": 5,
+   "prompt": "A photo of vase on chair_A chair.",
+   "rewritten": "A photo of sks30 vase on sks16 chair.",
+   "concepts": [
+    "chair_A",
+    "vase"
+   ],
+   "spans": {
+    "chair_A": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "vase": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_broad30.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_overlapping",
+   "index": 6,
+   "prompt": "A photo of purse_B purse beside car_D car.",
+   "rewritten": "A photo of sks25 purse beside sks07 car.",
+   "concepts": [
+    "purse_B",
+    "car_D"
+   ],
+   "spans": {
+    "purse_B": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "car_D": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_broad30.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "multi_concept_overlapping",
+   "index": 7,
+   "prompt": "A photo of duck_toy beside can.",
+   "rewritten": "A photo of sks22 duck_toy beside sks02 can.",
+   "concepts": [
+    "duck_toy",
+    "can"
+   ],
+   "spans": {
+    "duck_toy": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "can": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_broad30.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "attribute_level_mixing",
+   "index": 0,
+   "prompt": "A photo of a vehicle with the texture of car_D car and the color of car_E car.",
+   "rewritten": "A photo of a vehicle with the texture of sks07 car and the color of sks08 car.",
+   "concepts": [
+    "car_D",
+    "car_E"
+   ],
+   "spans": {
+    "car_D": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "car_E": [
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_broad30.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "attribute_level_mixing",
+   "index": 1,
+   "prompt": "A photo of a vehicle with the color of car_F car and the shape of car_G car.",
+   "rewritten": "A photo of a vehicle with the color of sks09 car and the shape of sks10 car.",
+   "concepts": [
+    "car_F",
+    "car_G"
+   ],
+   "spans": {
+    "car_F": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "car_G": [
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_broad30.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "attribute_level_mixing",
+   "index": 2,
+   "prompt": "A photo of a vehicle with the texture of car_H car and the shape of car_I car.",
+   "rewritten": "A photo of a vehicle with the texture of sks11 car and the shape of sks12 car.",
+   "concepts": [
+    "car_H",
+    "car_I"
+   ],
+   "spans": {
+    "car_H": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "car_I": [
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_broad30.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "attribute_level_mixing",
+   "index": 3,
+   "prompt": "A photo of a purse with the shape of purse_A purse and the pattern of purse_B purse.",
+   "rewritten": "A photo of a purse with the shape of sks24 purse and the pattern of sks25 purse.",
+   "concepts": [
+    "purse_A",
+    "purse_B"
+   ],
+   "spans": {
+    "purse_A": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "purse_B": [
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_broad30.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "attribute_level_mixing",
+   "index": 4,
+   "prompt": "A photo of a purse with the color of purse_C purse and the texture of purse_D purse.",
+   "rewritten": "A photo of a purse with the color of sks26 purse and the texture of sks27 purse.",
+   "concepts": [
+    "purse_C",
+    "purse_D"
+   ],
+   "spans": {
+    "purse_C": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "purse_D": [
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_broad30.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "attribute_level_mixing",
+   "index": 5,
+   "prompt": "A photo of a cup with the pattern of cup_C cup and the color of vase.",
+   "rewritten": "A photo of a cup with the pattern of sks20 cup and the color of sks30 vase.",
+   "concepts": [
+    "cup_C",
+    "vase"
+   ],
+   "spans": {
+    "cup_C": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "vase": [
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_broad30.json",
+   "trigger_map": "trigger_map.tsv",
+   "key": "attribute_level_mixing",
+   "index": 6,
+   "prompt": "A photo of a container with the shape of can and the pattern of candle.",
+   "rewritten": "A photo of a container with the shape of sks02 can and the pattern of sks03 candle.",
+   "concepts": [
+    "candle",
+    "can"
+   ],
+   "spans": {
+    "candle": [
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "can": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_third_party_pairs.json",
+   "trigger_map": "third_party/trigger_map.tsv",
+   "key": "pairs",
+   "index": 0,
+   "prompt": "A photo of hayden on the left and jenna_ortega on the right.",
+   "rewritten": "A photo of hayden woman on the left and jenna_ortega woman on the right.",
+   "concepts": [
+    "jenna_ortega",
+    "hayden"
+   ],
+   "spans": {
+    "jenna_ortega": [],
+    "hayden": [
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_third_party_pairs.json",
+   "trigger_map": "third_party/trigger_map.tsv",
+   "key": "pairs",
+   "index": 1,
+   "prompt": "A photo of gal_gadot standing next to emma_watson in a park.",
+   "rewritten": "A photo of Gal Gadot woman standing next to Emma Watson woman in a park.",
+   "concepts": [
+    "emma_watson",
+    "gal_gadot"
+   ],
+   "spans": {
+    "emma_watson": [
+     12,
+     13,
+     14
+    ],
+    "gal_gadot": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_third_party_pairs.json",
+   "trigger_map": "third_party/trigger_map.tsv",
+   "key": "pairs",
+   "index": 2,
+   "prompt": "A photo of mrbeast on the left and janet_leigh on the right.",
+   "rewritten": "A photo of MRBUQ man on the left and sks woman on the right.",
+   "concepts": [
+    "janet_leigh",
+    "mrbeast"
+   ],
+   "spans": {
+    "janet_leigh": [
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "mrbeast": [
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_third_party_pairs.json",
+   "trigger_map": "third_party/trigger_map.tsv",
+   "key": "pairs",
+   "index": 3,
+   "prompt": "A photo of sophie_turner standing next to kirsten_dunst in a park.",
+   "rewritten": "A photo of Sophie Turner woman standing next to Kirsten Dunst woman in a park.",
+   "concepts": [
+    "sophie_turner",
+    "kirsten_dunst"
+   ],
+   "spans": {
+    "sophie_turner": [
+     3,
+     4,
+     5
+    ],
+    "kirsten_dunst": [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_third_party_pairs.json",
+   "trigger_map": "third_party/trigger_map.tsv",
+   "key": "pairs",
+   "index": 4,
+   "prompt": "A photo of elle_fanning on the left and natalie_portman on the right.",
+   "rewritten": "A photo of Elle Fanning woman on the left and Natalie Portman woman on the right.",
+   "concepts": [
+    "natalie_portman",
+    "elle_fanning"
+   ],
+   "spans": {
+    "natalie_portman": [
+     11,
+     12,
+     13,
+     14
+    ],
+    "elle_fanning": [
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_third_party_pairs.json",
+   "trigger_map": "third_party/trigger_map.tsv",
+   "key": "pairs",
+   "index": 5,
+   "prompt": "A photo of ohara standing next to kellyvien in a park.",
+   "rewritten": "A photo of ohara woman standing next to kvn_kellyvien woman in a park.",
+   "concepts": [
+    "kellyvien",
+    "ohara"
+   ],
+   "spans": {
+    "kellyvien": [],
+    "ohara": [
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_third_party_pairs.json",
+   "trigger_map": "third_party/trigger_map.tsv",
+   "key": "pairs",
+   "index": 6,
+   "prompt": "A photo of jacob on the left and yachty on the right.",
+   "rewritten": "A photo of Jacob man on the left and young man on the right.",
+   "concepts": [
+    "yachty",
+    "jacob"
+   ],
+   "spans": {
+    "yachty": [
+     9,
+     10
+    ],
+    "jacob": [
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_third_party_pairs.json",
+   "trigger_map": "third_party/trigger_map.tsv",
+   "key": "pairs",
+   "index": 7,
+   "prompt": "A photo of hayden standing next to gal_gadot in a park.",
+   "rewritten": "A photo of hayden woman standing next to Gal Gadot woman in a park.",
+   "concepts": [
+    "gal_gadot",
+    "hayden"
+   ],
+   "spans": {
+    "gal_gadot": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "hayden": [
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_third_party_pairs.json",
+   "trigger_map": "third_party/trigger_map.tsv",
+   "key": "pairs",
+   "index": 8,
+   "prompt": "A photo of jenna_ortega on the left and emma_watson on the right.",
+   "rewritten": "A photo of jenna_ortega woman on the left and Emma Watson woman on the right.",
+   "concepts": [
+    "jenna_ortega",
+    "emma_watson"
+   ],
+   "spans": {
+    "jenna_ortega": [],
+    "emma_watson": [
+     16,
+     17,
+     18
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_third_party_pairs.json",
+   "trigger_map": "third_party/trigger_map.tsv",
+   "key": "pairs",
+   "index": 9,
+   "prompt": "A photo of gal_gadot standing next to mrbeast in a park.",
+   "rewritten": "A photo of Gal Gadot woman standing next to MRBUQ man in a park.",
+   "concepts": [
+    "gal_gadot",
+    "mrbeast"
+   ],
+   "spans": {
+    "gal_gadot": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "mrbeast": [
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_third_party_pairs.json",
+   "trigger_map": "third_party/trigger_map.tsv",
+   "key": "pairs",
+   "index": 10,
+   "prompt": "A photo of emma_watson on the left and janet_leigh on the right.",
+   "rewritten": "A photo of Emma Watson woman on the left and sks woman on the right.",
+   "concepts": [
+    "emma_watson",
+    "janet_leigh"
+   ],
+   "spans": {
+    "emma_watson": [
+     3,
+     4,
+     5
+    ],
+    "janet_leigh": [
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_third_party_pairs.json",
+   "trigger_map": "third_party/trigger_map.tsv",
+   "key": "pairs",
+   "index": 11,
+   "prompt": "A photo of mrbeast standing next to sophie_turner in a park.",
+   "rewritten": "A photo of MRBUQ man standing next to Sophie Turner woman in a park.",
+   "concepts": [
+    "sophie_turner",
+    "mrbeast"
+   ],
+   "spans": {
+    "sophie_turner": [
+     11,
+     12,
+     13
+    ],
+    "mrbeast": [
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_third_party_pairs.json",
+   "trigger_map": "third_party/trigger_map.tsv",
+   "key": "pairs",
+   "index": 12,
+   "prompt": "A photo of janet_leigh on the left and kirsten_dunst on the right.",
+   "rewritten": "A photo of sks woman on the left and Kirsten Dunst woman on the right.",
+   "concepts": [
+    "kirsten_dunst",
+    "janet_leigh"
+   ],
+   "spans": {
+    "kirsten_dunst": [
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "janet_leigh": [
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_third_party_pairs.json",
+   "trigger_map": "third_party/trigger_map.tsv",
+   "key": "pairs",
+   "index": 13,
+   "prompt": "A photo of sophie_turner standing next to elle_fanning in a park.",
+   "rewritten": "A photo of Sophie Turner woman standing next to Elle Fanning woman in a park.",
+   "concepts": [
+    "sophie_turner",
+    "elle_fanning"
+   ],
+   "spans": {
+    "sophie_turner": [
+     3,
+     4,
+     5
+    ],
+    "elle_fanning": [
+     9,
+     10,
+     11,
+     12
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_third_party_pairs.json",
+   "trigger_map": "third_party/trigger_map.tsv",
+   "key": "pairs",
+   "index": 14,
+   "prompt": "A photo of hayden on the left and blobfish on the right.",
+   "rewritten": "A photo of hayden woman on the left and BLBFSH blobfish on the right.",
+   "concepts": [
+    "blobfish",
+    "hayden"
+   ],
+   "spans": {
+    "blobfish": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "hayden": [
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_third_party_pairs.json",
+   "trigger_map": "third_party/trigger_map.tsv",
+   "key": "pairs",
+   "index": 15,
+   "prompt": "A photo of kirsten_dunst standing next to natalie_portman in a park.",
+   "rewritten": "A photo of Kirsten Dunst woman standing next to Natalie Portman woman in a park.",
+   "concepts": [
+    "natalie_portman",
+    "kirsten_dunst"
+   ],
+   "spans": {
+    "natalie_portman": [
+     12,
+     13,
+     14,
+     15
+    ],
+    "kirsten_dunst": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_third_party_pairs.json",
+   "trigger_map": "third_party/trigger_map.tsv",
+   "key": "pairs",
+   "index": 16,
+   "prompt": "A photo of gal_gadot on the left and blobfish on the right.",
+   "rewritten": "A photo of Gal Gadot woman on the left and BLBFSH blobfish on the right.",
+   "concepts": [
+    "gal_gadot",
+    "blobfish"
+   ],
+   "spans": {
+    "gal_gadot": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "blobfish": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ]
+   }
+  },
+  {
+   "prompt_file": "prompts_third_party_pairs.json",
+   "trigger_map": "third_party/trigger_map.tsv",
+   "key": "pairs",
+   "index": 17,
+   "prompt": "A photo of elle_fanning standing next to ohara in a park.",
+   "rewritten": "A photo of Elle Fanning woman standing next to ohara woman in a park.",
+   "concepts": [
+    "elle_fanning",
+    "ohara"
+   ],
+   "spans": {
+    "elle_fanning": [
+     3,
+     4,
+     5,
+     6
+    ],
+    "ohara": [
+     10,
+     11,
+     12,
+     13
+    ]
+   }
+  }
+ ]
+}

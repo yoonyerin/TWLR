@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "TWLR: Token-Wise Exclusive LoRA Routing"
+authors:
+  - family-names: Yoon
+    given-names: Yerin
+  - family-names: Bae
+    given-names: Ho
+repository-code: "https://github.com/yoonyerin/TWLR"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "One Adapter per Token: Plug-and-Play Multi-Concept LoRA Composition on Multimodal Diffusion Transformers"
+  authors:
+    - family-names: Yoon
+      given-names: Yerin
+    - family-names: Bae
+      given-names: Ho
+  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence"
+  year: 2027

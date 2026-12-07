@@ -1,0 +1,28 @@
+{
+  "multi_concept_disjoint": [
+    "A photo of car_A car on the left and car_B car on the right.",
+    "A photo of car_B car on the left and car_C car on the right.",
+    "A photo of car_A car on the left and car_C car on the right.",
+    "A photo of cat on the left and dog on the right.",
+    "A photo of teapot on the left and clock on the right.",
+    "A photo of cup_A cup on the left and teapot on the right.",
+    "A photo of cup_A cup on the left and cup_B cup on the right.",
+    "A photo of dog on the left and car_A car on the right.",
+    "A photo of cat on the left and clock on the right.",
+    "A photo of cup_B cup on the left and clock on the right."
+  ],
+  "multi_concept_overlapping": [
+    "A photo of dog sitting next to cat.",
+    "A photo of cat next to teapot.",
+    "A photo of dog next to clock.",
+    "A photo of cat sitting on car_A car.",
+    "A photo of dog beside cup_A cup."
+  ],
+  "attribute_level_mixing": [
+    "A photo of a vehicle with the texture of car_A car and the color of car_C car.",
+    "A photo of a vehicle with the color of car_B car and the shape of car_C car.",
+    "A photo of a cup with the shape of cup_A cup and the pattern of cup_B cup.",
+    "A photo of a teapot with the color of teapot and the pattern of cup_A cup.",
+    "A photo of an animal with the fur of dog and the pose of cat."
+  ]
+}

@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "twlr"
+version = "1.0.0"
+description = "Token-Wise Exclusive LoRA Routing: training-free multi-concept LoRA composition on MMDiT backbones (AAAI 2027)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "Yerin Yoon"}, {name = "Ho Bae"}]
+dependencies = [
+  "torch>=2.4",
+  "diffusers>=0.35,<0.38",
+  "transformers>=4.44",
+  "peft>=0.13",
+  "safetensors",
+  "accelerate",
+  "huggingface_hub",
+  "sentencepiece",
+  "protobuf",
+  "numpy",
+  "pillow",
+]
+
+[project.optional-dependencies]
+eval = ["scipy"]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/yoonyerin/TWLR"
+
+[tool.setuptools]
+packages = ["twlr"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

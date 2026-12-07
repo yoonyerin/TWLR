@@ -1,0 +1,36 @@
+{
+  "multi_concept_disjoint": [
+    "A photo of car_A car on the left and car_B car on the right.",
+    "A photo of car_C car on the left and car_D car on the right.",
+    "A photo of car_G car above and car_K car below.",
+    "A photo of backpack on the left and purse_B purse on the right.",
+    "A photo of purse_C purse on the left and purse_D purse on the right.",
+    "A photo of backpack above and purse_C purse below.",
+    "A photo of cup_A cup on the left and teapot on the right.",
+    "A photo of cup_C cup above and can below.",
+    "A photo of clock above and candle below.",
+    "A photo of vase on the left and clock on the right.",
+    "A photo of pink sunglasses above and duck toy below."
+  ],
+  "multi_concept_overlapping": [
+    "A photo of dog wearing pink sunglasses.",
+    "A photo of dog holding duck toy.",
+    "A photo of dog holding cup_B cup.",
+    "A photo of cat sitting on table_A table.",
+    "A photo of candle on table_A table.",
+    "A photo of teapot on table_A table.",
+    "A photo of backpack next to purse_B purse on table_A table.",
+    "A photo of purse_C purse next to can on table_A table.",
+    "A photo of vase next to clock on table_A table.",
+    "A photo of dog wearing pink sunglasses, with cat sitting on the right side of the image."
+  ],
+  "attribute_level_mixing": [
+    "A photo of a vehicle with the texture of car_A car and the color of car_B car.",
+    "A photo of a vehicle with the color of car_C car and the shape of car_B car.",
+    "A photo of a vehicle with the color of car_D car and the shape of car_C car.",
+    "A photo of a vehicle with the color of car_B car and the shape of car_C car.",
+    "A photo of a vehicle with the color of car_G car and the shape of car_K car.",
+    "A photo of a bag with the color of backpack and the texture of purse_B purse.",
+    "A photo of with a shape of cup_A cup and the color of teapot."
+  ]
+}
