@@ -1,33 +1,55 @@
-# TWLR: One Adapter per Token
+<h1 align="center">TWLR: One Adapter per Token</h1>
+<h3 align="center">Plug-and-Play Multi-Concept LoRA Composition on Multimodal Diffusion Transformers</h3>
 
-Official implementation of *One Adapter per Token: Plug-and-Play Multi-Concept LoRA Composition on Multimodal Diffusion Transformers* (AAAI 2027).
-TWLR stands for Token-Wise Exclusive LoRA Routing. Give TWLR several independently trained subject LoRAs and one prompt that
-names them; it composes them on FLUX.1-dev at generation time, with no
-retraining, no merged checkpoint and no user-drawn layout.  Every adapted
-layer applies one adapter per token at the strength it was trained with, so
-each subject keeps the identity its training bought.
+<p align="center"><b>AAAI 2027</b></p>
 
-<!-- [![arXiv](https://img.shields.io/badge/arXiv-XXXX.XXXXX-b31b1b.svg)](https://arxiv.org/abs/XXXX.XXXXX) -->
-[![Adapters](https://img.shields.io/badge/%F0%9F%A4%97%20Hub-adapters-yellow)](https://huggingface.co/yemoo/twlr-flux-dreambooth-adapters)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-![Python](https://img.shields.io/badge/python-3.10%2B-blue)
+<p align="center">
+  Yerin Yoon<sup>1</sup> &nbsp;&nbsp; Ho Bae<sup>2</sup><br>
+  <sup>1</sup>Division of Artificial Intelligence &amp; Software, Ewha Womans University<br>
+  <sup>2</sup>Department of Cyber Security, Ewha Womans University
+</p>
 
-![teaser](assets/teaser.jpg)
-*Figure 1 of the paper. Top: the 30-adapter pool stays loaded; only the adapters the prompt names (colored borders) act, and the rest leave the output bit-identical. Bottom: TWLR on the three scenarios, each subject's reference photo inset.*
+<p align="center">
+  <!-- <a href="https://arxiv.org/abs/XXXX.XXXXX"><img src="https://img.shields.io/badge/arXiv-XXXX.XXXXX-b31b1b.svg" alt="arXiv"></a> -->
+  <a href="https://huggingface.co/yemoo/twlr-flux-dreambooth-adapters"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hub-adapters-yellow" alt="Adapters"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License: MIT"></a>
+  <img src="https://img.shields.io/badge/python-3.10%2B-blue" alt="Python">
+</p>
 
-## News
+<p align="center"><img src="assets/fig1_teaser.jpg" width="100%" alt="Figure 1"></p>
 
-- **2026-12** Paper accepted at AAAI 2027; code, the 30 paper adapters and the benchmark prompts released.
+**TWLR** (Token-Wise Exclusive LoRA Routing) composes several independently trained subject LoRAs on FLUX.1-dev at generation time, with no retraining, no merged checkpoint and no user-drawn layout. Every adapted layer applies one adapter per token at the strength it was trained with, so each subject keeps the identity its training bought. The prompt alone picks which adapters act: adapters it never names leave the image bit-identical, so a whole library can stay loaded (Figure 1 of the paper, above).
+
+## Same prompt, same seed, every method
+
+<p align="center"><img src="assets/demo_all_methods.gif" width="100%" alt="All methods on Figure 1's prompts"></p>
+
+Each frame is one row of Figure 8 of the extended version: the subjects' reference photos, then the base model, the linear 1/K merge, LoRA Switch, LoRA Composite and TWLR at the same seed. The first three frames are Figure 1's prompts.
 
 ## How it works
 
-![method](assets/method.png)
+<p align="center"><img src="assets/fig2_method.png" width="100%" alt="Figure 2: method"></p>
 
 1. **Token to concept.** The prompt is matched against each loaded adapter's trigger phrase. The matched tokens form the adapter's identifier span; an adapter the prompt never names gets no span, no mask and no update, so the output is bit-identical at any pool size.
 2. **Concept to space.** A short *Layout Preview* (8 steps, routing off) reads where the model's own attention puts each named subject. An *Overlap Gate* decides whether that layout can be trusted: subjects that sit apart or merely touch keep the preview's winner-take-all masks; subjects whose attention collapses onto one object fall back to the *Random Split*, a seeded per-token partition.
 3. **Exclusive composition.** At all 342 adapted layers of FLUX.1-dev the output is `h(x) = W0 x + Σ_k M_k ⊙ Δ_k(x)` with disjoint ownership lists `M_k`: an owned token receives exactly one adapter's update at native scale, an unowned token receives the base model.
 
+<table>
+<tr>
+<td width="44%"><img src="assets/fig4_levels.jpg" alt="Figure 4: output blending vs update-level routing"></td>
+<td width="56%"><img src="assets/fig3_transport.jpg" alt="Figure 3: layout first, any injection site works"></td>
+</tr>
+<tr>
+<td valign="top"><b>Routing inside the update, not after it.</b> Regional baselines blend block outputs once every adapter has run on every token. TWLR gives each token one owner inside every adapted layer and leaves the shared attention untouched (Figure 4 of the extended version).</td>
+<td valign="top"><b>Why even a random split works.</b> The backbone decides the layout early and its attention carries each update's content to the subject's place, so the injection site need not be the output site (Figure 3 of the extended version).</td>
+</tr>
+</table>
+
 The method, including the gate's statistic and its frozen threshold, is in `twlr/` with docstrings that map each function to the paper's equations.
+
+## News
+
+- **2026-12** Paper accepted at AAAI 2027; code, the 30 paper adapters and the benchmark prompts released.
 
 ## Installation
 
@@ -76,9 +98,6 @@ python scripts/evaluate.py --dirs out/linear out/twlr --labels linear twlr \
     --prompts_json benchmarks/prompts_main.json --ref_root refs --out eval_main.json
 ```
 
-![seed sweep](assets/seed_sweep.gif)
-*Figure 1's overlapping prompt over ten seeds (main benchmark, seeds 100–109): the linear 1/K merge and TWLR side by side, same seed in each frame.*
-
 ## Adapters
 
 | pool | contents | how to get it |
@@ -103,8 +122,9 @@ Main benchmark (28 prompts × 10 seeds) and the held-out confirmation cohort (20
 | TWLR: preview masks always | .436 | .415 | .243 | .536 | .405 | .452 | 23.6 |
 | **TWLR: full** | .435 | .415 | .243 | .549 | .405 | .455 | 23.6 |
 
-![comparison](assets/comparison_grid.jpg)
-*Figure 8 of the extended version: every method on seven prompts, same seed within a row. Rows 3, 5 and 7 are Figure 1's prompts beside their same-seed baselines.*
+<p align="center"><img src="assets/fig8_qualitative.jpg" width="80%" alt="Figure 8: qualitative comparison, every method"></p>
+
+Figure 8 of the extended version: every method on seven prompts across the three scenarios, same seed within a row. Rows 3, 5 and 7 are Figure 1's prompts beside their same-seed baselines.
 
 ## Reproducing and verifying
 
