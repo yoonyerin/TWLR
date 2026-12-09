@@ -13,7 +13,7 @@ each subject keeps the identity its training bought.
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 
 ![teaser](assets/teaser.jpg)
-*Same prompt, same seed, same two adapters. Left of each pair: the adapters merged at weight 1/K. Right: TWLR. References are the subjects' training photographs.*
+*Figure 1 of the paper. Top: the 30-adapter pool stays loaded; only the adapters the prompt names (colored borders) act, and the rest leave the output bit-identical. Bottom: TWLR on the three scenarios, each subject's reference photo inset.*
 
 ## News
 
@@ -77,7 +77,7 @@ python scripts/evaluate.py --dirs out/linear out/twlr --labels linear twlr \
 ```
 
 ![seed sweep](assets/seed_sweep.gif)
-*Ten seeds of one prompt (main benchmark, seeds 100–109): the linear merge and TWLR side by side.*
+*Figure 1's overlapping prompt over ten seeds (main benchmark, seeds 100–109): the linear 1/K merge and TWLR side by side, same seed in each frame.*
 
 ## Adapters
 
@@ -104,6 +104,7 @@ Main benchmark (28 prompts × 10 seeds) and the held-out confirmation cohort (20
 | **TWLR: full** | .435 | .415 | .243 | .549 | .405 | .455 | 23.6 |
 
 ![comparison](assets/comparison_grid.jpg)
+*Figure 8 of the extended version: every method on seven prompts, same seed within a row. Rows 3, 5 and 7 are Figure 1's prompts beside their same-seed baselines.*
 
 ## Reproducing and verifying
 
