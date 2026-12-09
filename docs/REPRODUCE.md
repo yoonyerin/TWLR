@@ -20,7 +20,7 @@ K="multi_concept_disjoint multi_concept_overlapping attribute_level_mixing"
 G="--lora_root adapters --prompts_json benchmarks/prompts_main.json --keys $K --samples_per_prompt 10 --seed 100"
 ```
 
-## Table 1, main benchmark (prompts_main, seeds 100-109)
+## Table 2, main benchmark (prompts_main, seeds 100-109)
 
 | paper row | command |
 |---|---|
@@ -29,7 +29,7 @@ G="--lora_root adapters --prompts_json benchmarks/prompts_main.json --keys $K --
 | LoRA Switch | `python scripts/generate.py $G --outdir out/switch --mode switch` |
 | LoRA Composite | see the ComposLoRA code (`compose_lora.py --method composite`) at lora_scale 0.8 |
 | TWLR: Random Split only | `python scripts/generate.py $G --outdir out/twlr_random --mode twlr --mask_source random` |
-| TWLR: Layout Preview always | `python scripts/generate.py $G --outdir out/twlr_attn --mode twlr --mask_source attn --preview_steps 0` |
+| TWLR: preview masks always | `python scripts/generate.py $G --outdir out/twlr_attn --mode twlr --mask_source attn --preview_steps 0` |
 | TWLR: full | `python scripts/generate.py $G --outdir out/twlr --mode twlr --mask_source auto --preview_steps 0` |
 
 Then
@@ -42,7 +42,7 @@ python scripts/add_imagereward.py --json eval_main.json      # separate environm
 ```
 
 `--preview_steps 0` runs the Layout Preview for the full 28 steps, which is
-how the Table 1 TWLR rows were generated.  The method text and the cost table
+how the Table 2 TWLR rows were generated.  The method text and the cost table
 use the 8-step preview (the default of `generate.py`), which preserves the
 effect (supplement Part B: +0.098 vs +0.095 over the linear merge).  The
 published "full" row was assembled from the two forced arms by the gate's

@@ -1,7 +1,7 @@
-# One Adapter per Token: Plug-and-Play Multi-Concept LoRA Composition on Multimodal Diffusion Transformers (AAAI 2027)
+# TWLR: One Adapter per Token
 
-Official implementation of **TWLR** (Token-Wise Exclusive LoRA Routing).
-Give TWLR several independently trained subject LoRAs and one prompt that
+Official implementation of *One Adapter per Token: Plug-and-Play Multi-Concept LoRA Composition on Multimodal Diffusion Transformers* (AAAI 2027).
+TWLR stands for Token-Wise Exclusive LoRA Routing. Give TWLR several independently trained subject LoRAs and one prompt that
 names them; it composes them on FLUX.1-dev at generation time, with no
 retraining, no merged checkpoint and no user-drawn layout.  Every adapted
 layer applies one adapter per token at the strength it was trained with, so
@@ -17,8 +17,7 @@ each subject keeps the identity its training bought.
 
 ## News
 
-- **2026-12** Code, the 30 paper adapters and the benchmark prompts released.
-- **2026-11** Paper accepted at AAAI 2027.
+- **2026-12** Paper accepted at AAAI 2027; code, the 30 paper adapters and the benchmark prompts released.
 
 ## How it works
 
@@ -92,7 +91,7 @@ Reference photographs for scoring are not redistributed either; `scripts/prepare
 
 ## Results
 
-Main benchmark (28 prompts × 10 seeds) and the held-out confirmation cohort (20 unseen prompts, unseen seeds), FLUX.1-dev, 512², paired on prompt and seed.  Numbers from the paper (Table 1); `docs/REPRODUCE.md` gives the command behind every row.
+Main benchmark (28 prompts × 10 seeds) and the held-out confirmation cohort (20 unseen prompts, unseen seeds), FLUX.1-dev, 512², paired on prompt and seed.  Numbers from the paper (Table 2); `docs/REPRODUCE.md` gives the command behind every row. The main-benchmark DINO column pools the 28 prompts with the 30-prompt broad cohort (n = 580 per method); the other main-benchmark columns are the 28 prompts (n = 280).
 
 | method | DINO ↑ | Seg DINO ↑ | CLIP-T ↑ | ImageReward ↑ | held-out DINO ↑ | held-out Seg DINO ↑ | s / image |
 |---|---|---|---|---|---|---|---|
@@ -101,16 +100,16 @@ Main benchmark (28 prompts × 10 seeds) and the held-out confirmation cohort (20
 | LoRA Switch | .403 | .363 | .241 | .370 | .352 | .386 | 17.9 |
 | LoRA Composite | .404 | .352 | .242 | .419 | .352 | .384 | 19.1 |
 | TWLR: Random Split only | .430 | .405 | .243 | .552 | .395 | .434 | 19.1 |
-| TWLR: Layout Preview always | .436 | .415 | .243 | .536 | .405 | .452 | 23.6 |
+| TWLR: preview masks always | .436 | .415 | .243 | .536 | .405 | .452 | 23.6 |
 | **TWLR: full** | .435 | .415 | .243 | .549 | .405 | .455 | 23.6 |
 
 ![comparison](assets/comparison_grid.jpg)
 
 ## Reproducing and verifying
 
-* `docs/REPRODUCE.md` maps every paper row to a command, with the exact flags each cohort used (the Table 1 TWLR rows ran the Layout Preview for the full 28 steps; the method text and the cost column use the 8-step preview, which preserves the effect).
+* `docs/REPRODUCE.md` maps every paper row to a command, with the exact flags each cohort used (the Table 2 TWLR rows ran the Layout Preview for the full 28 steps; the method text and the cost column use the 8-step preview, which preserves the effect).
 * **Null control.** `--mode null` installs TWLR's wrappers with routing disabled; its images must equal `--mode linear` byte for byte.  If they do not, the environment differs from the paper's and no metric should be read.
-* **Byte-exact reproduction.** With the pinned versions on an RTX A6000, `scripts/generate.py` at the paper's flags reproduces the paper's archived images byte for byte: checked on prompts of all three scenarios, two seeds each, for the three TWLR rows of Table 1 (the gate's per-image decisions included), the linear merge and the null control.
+* **Byte-exact reproduction.** With the pinned versions on an RTX A6000, `scripts/generate.py` at the paper's flags reproduces the paper's archived images byte for byte: checked on prompts of all three scenarios, two seeds each, for the three TWLR rows of Table 2 (the gate's per-image decisions included), the linear merge and the null control.
 * `tests/` (`pytest`) checks the identifier spans against the spans the paper's runs used for all 96 benchmark prompts, the mask invariants, the Random Split draw, the gate statistic and the masked forward on a synthetic layer.
 
 ## What is in the repository
