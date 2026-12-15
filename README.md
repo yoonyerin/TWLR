@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <!-- <a href="https://arxiv.org/abs/XXXX.XXXXX"><img src="https://img.shields.io/badge/arXiv-XXXX.XXXXX-b31b1b.svg" alt="arXiv"></a> -->
+  <a href="https://arxiv.org/abs/2612.21383"><img src="https://img.shields.io/badge/arXiv-2612.21383-b31b1b.svg" alt="arXiv"></a>
   <a href="extended.pdf"><img src="https://img.shields.io/badge/paper-extended%20version-8A2BE2" alt="Extended version"></a>
   <a href="https://huggingface.co/yemoo/twlr-flux-dreambooth-adapters"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hub-adapters-yellow" alt="Adapters"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License: MIT"></a>
@@ -161,7 +161,9 @@ tests/           pytest suite
   title     = {One Adapter per Token: Plug-and-Play Multi-Concept LoRA Composition on Multimodal Diffusion Transformers},
   author    = {Yoon, Yerin and Bae, Ho},
   booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
-  year      = {2027}
+  year      = {2027},
+  eprint    = {2612.21383},
+  archivePrefix = {arXiv}
 }
 ```
 
